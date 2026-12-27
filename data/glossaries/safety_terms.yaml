@@ -1,0 +1,30 @@
+schema_version: "1.0"
+terms:
+  supplemental_disclaimer:
+    en: "Supplemental aid only. This does not replace your official pharmacy guide."
+    es: "Ayuda adicional solamente. No reemplaza la guía oficial de su farmacia."
+    zh: "仅为辅助说明，不能替代药房提供的官方用药指南。"
+  draft_banner:
+    en: "DRAFT - NOT APPROVED FOR PATIENT USE OR PRINTING"
+    es: "BORRADOR - NO APROBADO PARA PACIENTES NI IMPRESIÓN"
+    zh: "草案 - 未经批准，不可用于患者或打印"
+  call_911_heading:
+    en: "Call 911 now"
+    es: "Llame al 911 ahora"
+    zh: "请立即拨打 911"
+  call_clinic_heading:
+    en: "Call your clinic"
+    es: "Llame a su clínica"
+    zh: "请联系您的诊所"
+  do_not_heading:
+    en: "Do not"
+    es: "No haga"
+    zh: "请勿"
+  teach_back_heading:
+    en: "Check your understanding"
+    es: "Confirme que entiende"
+    zh: "确认您已了解"
+  see_full_guide:
+    en: "See your official pharmacy guide for full drug details."
+    es: "Consulte la guía oficial de su farmacia para todos los detalles."
+    zh: "完整用药信息请参阅药房提供的官方指南。"
