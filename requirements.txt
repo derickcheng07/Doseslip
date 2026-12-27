@@ -1,0 +1,7 @@
+jinja2
+weasyprint
+textstat
+pyyaml
+jsonschema
+qrcode[pil]
+pytest

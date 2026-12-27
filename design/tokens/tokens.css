@@ -1,0 +1,46 @@
+:root {
+  --cf-raw-white: #FFFFFF;
+  --cf-raw-ink: #1A1E24;
+  --cf-raw-muted: #525B63;
+  --cf-raw-rule: #CDD2D6;
+  --cf-raw-ring: #B4BCC2;
+
+  --cf-raw-slate: #1E293B;
+  --cf-raw-sky: #66CCEE;
+  --cf-raw-red: #D12C1F;
+  --cf-raw-red-tint: #FCF2F1;
+  --cf-raw-surface-subtle: #F5F6F7;
+  --cf-raw-obsidian: #0F172A;
+
+  --cf-raw-pine: #1F5747;
+  --cf-raw-indigo: #243B73;
+  --cf-raw-plum: #4B355C;
+  --cf-raw-charcoal: #262422;
+
+  --cf-bg-page: var(--cf-raw-white);
+  --cf-text-primary: var(--cf-raw-ink);
+  --cf-text-secondary: var(--cf-raw-muted);
+  --cf-border-hairline: var(--cf-raw-rule);
+
+  --cf-tier-mild: var(--cf-raw-slate);
+  --cf-tier-call: var(--cf-raw-sky);
+  --cf-tier-call-stroke: var(--cf-raw-ink);
+  --cf-tier-urgent: var(--cf-raw-red);
+  --cf-tier-urgent-bg: var(--cf-raw-red-tint);
+  --cf-tier-none: var(--cf-raw-ring);
+
+  --cf-doc-handout: var(--cf-raw-pine);
+  --cf-doc-trial: var(--cf-raw-indigo);
+  --cf-doc-surgery: var(--cf-raw-plum);
+  --cf-doc-safety: var(--cf-raw-charcoal);
+
+  --cf-showcase-bg: radial-gradient(circle at 75% 25%, rgba(102, 204, 238, 0.16), transparent 55%), linear-gradient(160deg, #0F172A 0%, #1E293B 100%);
+
+  --cf-font-sans: 'IBM Plex Sans', sans-serif;
+  --cf-font-mono: 'Atkinson Hyperlegible Mono', monospace;
+  --cf-font-cjk: 'Microsoft YaHei', 'Noto Sans SC', sans-serif;
+
+  --cf-gutter-fold: 7mm;
+  --cf-card-width: 85.6mm;
+  --cf-card-height: 54mm;
+}
